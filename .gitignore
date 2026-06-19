@@ -1,0 +1,54 @@
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leases/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Log]s/
+[Te]stResults/
+
+## Visual Studio 2015/2017/2019/2022 cache directories
+.vs/
+
+## Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## JetBrains Rider / IntelliJ
+.idea/
+*.sln.iml
+
+## NuGet Packages
+*.nupkg
+## The packages folder can be ignored because of PackageReference
+**/packages/
+project.assets.json
+project.lock.json
+
+## OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Local App Settings & Secrets
+*.secret
+*.env
+appsettings.local.json
+appsettings.Development.json

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SubtitlePowerTools.CLI/SubtitlePowerTools.CLI.csproj" />
+  <Project Path="SubtitlePowerTools.Core/SubtitlePowerTools.Core.csproj" />
+  <Project Path="SubtitlePowerTools.Tests/SubtitlePowerTools.Tests.csproj" />
+</Solution>
